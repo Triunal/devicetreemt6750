@@ -10,13 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Omni stuff.
-$(call inherit-product, vendor/omni/config/common.mk)
+$(call inherit-product, vendor/twrp/config/common.mk)
 
 # Inherit from Pad_14_Pro device
 $(call inherit-product, device/alps/Pad_14_Pro/device.mk)
 
 PRODUCT_DEVICE := Pad_14_Pro
-PRODUCT_NAME := omni_Pad_14_Pro
+PRODUCT_NAME := twrp_Pad_14_Pro
 PRODUCT_BRAND := Pad 14 Pro
 PRODUCT_MODEL := Pad 14 Pro
 PRODUCT_MANUFACTURER := alps

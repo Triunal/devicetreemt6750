@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_Pad_14_Pro.mk
+    $(LOCAL_DIR)/twrp_Pad_14_Pro.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_Pad_14_Pro-user \
-    omni_Pad_14_Pro-userdebug \
-    omni_Pad_14_Pro-eng
+    twrp_Pad_14_Pro-user \
+    twrp_Pad_14_Pro-userdebug \
+    twrp_Pad_14_Pro-eng
